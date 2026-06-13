@@ -1,0 +1,114 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="510" viewBox="0 0 510 510">
+  <defs>
+    <pattern id="hatch-light" patternUnits="userSpaceOnUse" width="10" height="10" patternTransform="rotate(45)">
+      <rect x="0" y="0" width="10" height="10" fill="#ffffff" />
+      <line x1="0" y1="0" x2="0" y2="10" stroke="#1a1a1a" stroke-width="1.2" />
+    </pattern>
+    <pattern id="hatch-full" patternUnits="userSpaceOnUse" width="6" height="6" patternTransform="rotate(45)">
+      <rect x="0" y="0" width="6" height="6" fill="#ffffff" />
+      <line x1="0" y1="0" x2="0" y2="6" stroke="#1a1a1a" stroke-width="1.8" />
+    </pattern>
+    <pattern id="dot-sparse" patternUnits="userSpaceOnUse" width="6" height="6">
+      <circle cx="5" cy="5" r="1.3" fill="#1a1a1a" />
+    </pattern>
+    <pattern id="dot-dense" patternUnits="userSpaceOnUse" width="8" height="8">
+      <circle cx="4" cy="4" r="1.3" fill="#1a1a1a" />
+    </pattern>
+    <clipPath id="cell-clip">
+      <rect x="0" y="0" width="120" height="120" rx="4" />
+    </clipPath>
+  </defs>
+  <rect x="1.5" y="1.5" width="507" height="507" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3" />
+  <rect x="9" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(9,9) scale(1.2)">
+    <g transform="rotate(45 50.0 50.0)">
+      <rect x="67.86666666666667" y="14.533333333333335" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+      <rect x="67.86666666666667" y="41.2" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="133" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(133,9) scale(1.2)">
+    <g>
+      <polygon points="23.333333333333336,14.533333333333335 30.95,27.73 15.71,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="50.00000000000001,14.533333333333335 57.62,27.73 42.38,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="76.66666666666667,14.533333333333335 84.29,27.73 69.05,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="23.333333333333336,41.2 30.95,54.40 15.71,54.40" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="257" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(257,9) scale(1.2)">
+    <g transform="rotate(45 50.0 50.0)">
+      <circle cx="23.333333333333336" cy="76.66666666666667" r="8.8" fill="url(#dot-sparse)" stroke="#1a1a1a" stroke-width="2.5" />
+      <circle cx="50.00000000000001" cy="76.66666666666667" r="8.8" fill="url(#dot-sparse)" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="9" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(9,133) scale(1.2)">
+    <g transform="rotate(-45 50.0 50.0)">
+      <circle cx="23.333333333333336" cy="76.66666666666667" r="8.8" fill="url(#dot-sparse)" stroke="#1a1a1a" stroke-width="2.5" />
+      <circle cx="50.00000000000001" cy="76.66666666666667" r="8.8" fill="url(#dot-sparse)" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="133" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(133,133) scale(1.2)">
+    <g transform="rotate(-45 50.0 50.0)">
+      <rect x="67.86666666666667" y="14.533333333333335" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+      <rect x="67.86666666666667" y="41.2" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="257" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(257,133) scale(1.2)">
+    <g transform="rotate(-90 50.0 50.0)">
+      <polygon points="23.333333333333336,14.533333333333335 30.95,27.73 15.71,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="50.00000000000001,14.533333333333335 57.62,27.73 42.38,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="76.66666666666667,14.533333333333335 84.29,27.73 69.05,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="23.333333333333336,41.2 30.95,54.40 15.71,54.40" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="9" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(9,257) scale(1.2)">
+    <g transform="rotate(-180 50.0 50.0)">
+      <polygon points="23.333333333333336,14.533333333333335 30.95,27.73 15.71,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="50.00000000000001,14.533333333333335 57.62,27.73 42.38,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="76.66666666666667,14.533333333333335 84.29,27.73 69.05,27.73" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+      <polygon points="23.333333333333336,41.2 30.95,54.40 15.71,54.40" fill="url(#dot-dense)" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="133" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(133,257) scale(1.2)">
+    <g transform="rotate(-135 50.0 50.0)">
+      <circle cx="23.333333333333336" cy="76.66666666666667" r="8.8" fill="url(#dot-sparse)" stroke="#1a1a1a" stroke-width="2.5" />
+      <circle cx="50.00000000000001" cy="76.66666666666667" r="8.8" fill="url(#dot-sparse)" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="257" y="257" width="120" height="120" rx="4" fill="#f4f4f4" stroke="#cccccc" stroke-width="0.5" />
+  <text x="317.0" y="326.0" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#999999">?</text>
+  <rect x="9" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(9,381) scale(1.2)">
+    <g transform="rotate(-135 50.0 50.0)">
+      <rect x="67.86666666666667" y="14.533333333333335" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+      <rect x="67.86666666666667" y="41.2" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="133" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(133,381) scale(1.2)">
+    <g transform="rotate(-135 50.0 50.0)">
+      <rect x="67.86666666666667" y="14.533333333333335" width="17.6" height="17.6" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+      <rect x="67.86666666666667" y="41.2" width="17.6" height="17.6" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="257" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(257,381) scale(1.2)">
+    <g transform="rotate(-135 50.0 50.0)">
+      <rect x="67.86666666666667" y="14.533333333333335" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+      <rect x="67.86666666666667" y="41.2" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+      <rect x="67.86666666666667" y="67.86666666666667" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+  <rect x="381" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <g transform="translate(381,381) scale(1.2)">
+    <g transform="rotate(-135 50.0 50.0)">
+      <rect x="67.86666666666667" y="14.533333333333335" width="17.6" height="17.6" fill="#9e9e9e" stroke="#1a1a1a" stroke-width="2.5" />
+    </g>
+  </g>
+</svg>
