@@ -1,0 +1,42 @@
+# 의존성
+node_modules/
+
+# Expo
+.expo/
+dist/
+web-build/
+expo-env.d.ts
+
+# 네이티브 빌드 산출물 (expo prebuild 사용 시 주석 해제)
+# /ios
+# /android
+*.orig.*
+*.jks
+*.p8
+*.p12
+*.key
+*.mobileprovision
+
+# Metro
+.metro-health-check*
+
+# 디버그 로그
+npm-debug.*
+yarn-debug.*
+yarn-error.*
+*.log
+
+# 환경 변수 (서버 주소·키 등 비밀값)
+.env
+.env*.local
+
+# TypeScript
+*.tsbuildinfo
+
+# macOS
+.DS_Store
+*.pem
+
+# IDE
+.vscode/
+.idea/
