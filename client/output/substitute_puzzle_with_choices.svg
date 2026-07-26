@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="510" viewBox="0 0 510 510">
+  <rect x="1.5" y="1.5" width="507" height="507" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3" />
+  <rect x="9" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 44.28,115.70 L 44.28,66.25" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 44.28,66.25 L 93.72,66.25" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 93.72,66.25 L 93.72,22.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="133" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 193.00,22.30 L 233.47,45.65" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 233.47,45.65 L 233.47,92.35" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 233.47,92.35 L 193.00,115.70" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 193.00,115.70 L 152.53,92.35" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 152.53,92.35 L 152.53,45.65" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 152.53,45.65 L 193.00,22.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="257" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 317.00,22.30 L 337.01,69.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 337.01,69.00 L 317.00,115.70" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 317.00,115.70 L 296.99,69.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 296.99,69.00 L 317.00,22.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="9" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 62.31,165.91 C 80.19,174.94 80.19,183.97 62.31,193.00 C 80.19,202.03 80.19,211.06 62.31,220.09" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="133" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 193.00,165.91 C 176.21,174.94 176.21,183.97 193.00,193.00 C 209.79,202.03 209.79,211.06 193.00,220.09" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="257" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 317.00,165.91 C 330.00,171.93 330.00,177.95 317.00,183.97 C 304.00,189.99 304.00,196.01 317.00,202.03 C 330.00,208.05 330.00,214.07 317.00,220.09" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="9" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 50.46,363.70 C 34.14,355.46 34.14,347.22 50.46,338.98 C 34.14,330.74 34.14,322.49 50.46,314.25" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 50.46,314.25 C 58.70,297.94 66.94,297.94 75.18,314.25 C 83.42,297.94 91.66,297.94 99.90,314.25" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 99.90,314.25 C 85.40,306.93 85.40,299.60 99.90,292.28 C 85.40,284.95 85.40,277.63 99.90,270.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="133" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 193.00,274.55 C 192.55,289.49 198.68,293.03 211.40,285.16 C 224.11,277.29 230.24,280.83 229.79,295.77" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 229.79,295.77 C 216.63,302.85 216.63,309.92 229.79,317.00 C 242.95,324.08 242.95,331.15 229.79,338.23" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 229.79,338.23 C 217.08,330.36 210.95,333.90 211.40,348.84 C 211.85,363.78 205.71,367.32 193.00,359.45" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 193.00,359.45 C 193.45,344.51 187.32,340.97 174.60,348.84 C 161.89,356.71 155.76,353.17 156.21,338.23" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 156.21,338.23 C 169.37,331.15 169.37,324.08 156.21,317.00 C 143.05,309.92 143.05,302.85 156.21,295.77" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 156.21,295.77 C 168.92,303.64 175.05,300.10 174.60,285.16 C 174.15,270.22 180.29,266.68 193.00,274.55" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="257" y="257" width="120" height="120" rx="4" fill="#f4f4f4" stroke="#cccccc" stroke-width="0.5" />
+  <text x="317.0" y="326.0" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#999999">?</text>
+  <rect x="9" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 69.00,394.30 C 82.43,394.69 84.66,399.87 75.67,409.87 C 66.69,419.86 68.91,425.05 82.34,425.43 C 95.77,425.82 98.00,431.01 89.01,441.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 89.01,441.00 C 98.00,450.99 95.77,456.18 82.34,456.57 C 68.91,456.95 66.69,462.14 75.67,472.13 C 84.66,482.13 82.43,487.31 69.00,487.70" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 69.00,487.70 C 55.57,487.31 53.34,482.13 62.33,472.13 C 71.31,462.14 69.09,456.95 55.66,456.57 C 42.23,456.18 40.00,450.99 48.99,441.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 48.99,441.00 C 40.00,431.01 42.23,425.82 55.66,425.43 C 69.09,425.05 71.31,419.86 62.33,409.87 C 53.34,399.87 55.57,394.69 69.00,394.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="133" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 193.00,394.30 C 211.75,395.48 215.08,403.26 203.01,417.65 C 221.75,418.83 225.09,426.61 213.01,441.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 213.01,441.00 C 225.09,455.39 221.75,463.17 203.01,464.35 C 215.08,478.74 211.75,486.52 193.00,487.70" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 193.00,487.70 C 174.25,486.52 170.92,478.74 182.99,464.35 C 164.25,463.17 160.91,455.39 172.99,441.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 172.99,441.00 C 160.91,426.61 164.25,418.83 182.99,417.65 C 170.92,403.26 174.25,395.48 193.00,394.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="257" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 317.00,394.30 C 307.49,407.59 310.83,415.37 327.01,417.65 C 344.82,419.23 348.16,427.01 337.01,441.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 337.01,441.00 C 320.84,443.28 317.50,451.06 327.01,464.35 C 338.15,478.34 334.81,486.12 317.00,487.70" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 317.00,487.70 C 326.51,474.41 323.17,466.63 306.99,464.35 C 289.18,462.77 285.84,454.99 296.99,441.00" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 296.99,441.00 C 313.16,438.72 316.50,430.94 306.99,417.65 C 295.85,403.66 299.19,395.88 317.00,394.30" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <rect x="381" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <path d="M 441.00,397.97 C 450.31,391.41 454.45,393.80 453.43,405.14 C 452.41,416.48 456.56,418.87 465.86,412.31 C 475.17,405.75 479.32,408.14 478.30,419.48" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 478.30,419.48 C 488.62,424.26 488.62,429.05 478.30,433.83 C 467.97,438.61 467.97,443.39 478.30,448.17 C 488.62,452.95 488.62,457.74 478.30,462.52" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 478.30,462.52 C 479.32,473.86 475.17,476.25 465.86,469.69 C 456.56,463.13 452.41,465.52 453.43,476.86 C 454.45,488.20 450.31,490.59 441.00,484.03" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 441.00,484.03 C 431.69,490.59 427.55,488.20 428.57,476.86 C 429.59,465.52 425.44,463.13 416.14,469.69 C 406.83,476.25 402.68,473.86 403.70,462.52" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 403.70,462.52 C 393.38,457.74 393.38,452.95 403.70,448.17 C 414.03,443.39 414.03,438.61 403.70,433.83 C 393.38,429.05 393.38,424.26 403.70,419.48" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+  <path d="M 403.70,419.48 C 402.68,408.14 406.83,405.75 416.14,412.31 C 425.44,418.87 429.59,416.48 428.57,405.14 C 427.55,393.80 431.69,391.41 441.00,397.97" fill="none" stroke="#1a1a1a" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round" />
+</svg>
