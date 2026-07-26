@@ -1,0 +1,6 @@
+[tool.pytest.ini_options]
+# 저장소 루트를 import 경로에 두어 `puzzles.invariance.*`를 찾게 한다.
+pythonpath = ["."]
+# 주제별 테스트 폴더에 같은 파일명이 있어도 충돌하지 않도록 importlib 모드 사용.
+addopts = "--import-mode=importlib"
+testpaths = ["tests"]

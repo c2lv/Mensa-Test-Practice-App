@@ -1,0 +1,18 @@
+# 가상환경 (README: uv venv 로 각자 만든다)
+.venv/
+
+# 파이썬 캐시
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# 문제 은행 — 프리셋과 시드(=순번)로 언제든 재생성되는 산출물 (5MB+)
+# samples/ 는 눈으로 확인하는 기준 이미지라 추적한다.
+problems/
+
+# 골든 해시 검증 임시 산출물 (README 참고)
+_golden/
+hashes.json
+
+# macOS
+.DS_Store
