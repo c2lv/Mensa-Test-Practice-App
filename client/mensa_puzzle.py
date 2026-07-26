@@ -882,42 +882,41 @@ def generate_random_puzzle_with_choices_svg(seed: int | None = None, consistent:
     걸쳐 "모두 같거나 모두 다르게"만 나오는 일관성 모드로 생성한다 (자세한 설명은
     generate_random_layers 참고). False면 그런 제약 없이 완전히 독립적으로 뽑는다.
 
-    Returns: (svg_string, correct_index, explanation) — explanation은 explain_puzzle이
-    만든, 퍼즐에 적용된 규칙을 그룹별로 정리한 해설 문자열.
+    Returns: (svg_string, explanation) — explanation은 explain_puzzle이 만든,
+    퍼즐에 적용된 규칙을 그룹별로 정리한 해설 문자열.
     """
     rng = random.Random(seed)
     layers = generate_random_layers(rng, consistent=consistent)
     choice_seed = rng.randint(0, 2 ** 31 - 1)
-    svg, correct_index = generate_puzzle_with_choices_svg(layers, seed=choice_seed)
-    return svg, correct_index, explain_puzzle(layers)
+    svg = generate_puzzle_with_choices_svg(layers, seed=choice_seed)
+    return svg, explain_puzzle(layers)
 
 
 def generate_puzzle_with_choices_svg(layers: list[Layer], bg_layers: list[BgLayer] | None = None,
-                                     seed: int | None = None) -> tuple[str, int]:
+                                     seed: int | None = None) -> str:
     """
-    3×3 퍼즐과 그 정답에 대한 4지선다 보기를 하나의 정사각형 SVG로 합쳐서 생성합니다.
+    3×3 퍼즐과 오답 보기를 하나의 SVG(가로 3칸 × 세로 4칸)로 합쳐서 생성합니다.
 
-    전체 캔버스는 4×4 격자 크기(정사각형)로 잡되, 실제로 그려지는 칸은 다음 두 그룹뿐이고
-    나머지 칸((3,0)~(3,2) 위치, 퍼즐 우측 상단)은 아무것도 그리지 않아 투명하게 비워둡니다 —
-    그 결과 이미지 전체 비율은 정사각형을 유지하면서 불필요한 흰 칸은 생기지 않습니다.
+      - (0,0)~(2,2): 3×3 퍼즐. 오른쪽 아래 (2,2) 칸에는 ?가 아니라 정답이 그대로 들어갑니다.
+      - (0,3)~(2,3): 마지막 줄 — 그럴듯한 오답 3개
 
-      - (0,0)~(2,2): 기존과 동일한 3×3 퍼즐 (마지막 칸은 ?, 자체 외곽 테두리 포함)
-      - (0,3)~(3,3): 보기 4칸 — 그중 하나는 ?의 정답, 나머지 3개는 그럴듯한 오답
+    즉 정답 위치가 (2,2)로 고정되므로 따로 정답 인덱스를 돌려주지 않습니다.
 
-    Returns: (svg_string, correct_index) — correct_index는 보기 4개 중 정답 위치(0~3)
+    Returns: svg_string
     """
     rng = random.Random(seed)
     cell_layers, cell_bg = compute_cell_specs(layers, bg_layers)
     puzzle_types = {l.type for l in layers}
     choice_specs, correct_index = generate_choice_set(cell_layers[2][2], cell_bg[2][2], rng, puzzle_types)
+    wrong_specs = [s for i, s in enumerate(choice_specs) if i != correct_index]
 
-    grid_n = 4  # 정사각형 캔버스 크기를 4×4 격자 기준으로 산정
-    total = PUZZLE_PAD * 2 + CELL_PX * grid_n + GAP * (grid_n - 1) + BORDER * 2
+    total_w = PUZZLE_PAD * 2 + CELL_PX * 3 + GAP * 2 + BORDER * 2
+    total_h = PUZZLE_PAD * 2 + CELL_PX * 4 + GAP * 3 + BORDER * 2
     root = ET.Element('svg', {
         'xmlns': 'http://www.w3.org/2000/svg',
-        'width': str(total),
-        'height': str(total),
-        'viewBox': f'0 0 {total} {total}',
+        'width': str(total_w),
+        'height': str(total_h),
+        'viewBox': f'0 0 {total_w} {total_h}',
     })
     defs_el = build_defs()
     cell_clip = svg_elem('clipPath', id='cell-clip')
@@ -925,46 +924,29 @@ def generate_puzzle_with_choices_svg(layers: list[Layer], bg_layers: list[BgLaye
     defs_el.append(cell_clip)
     root.append(defs_el)
 
-    # 외곽 테두리 (정사각형 전체를 감쌈)
+    # 외곽 테두리
     root.append(svg_elem('rect',
         x=BORDER / 2, y=BORDER / 2,
-        width=total - BORDER, height=total - BORDER,
+        width=total_w - BORDER, height=total_h - BORDER,
         rx=8, fill='none', stroke=COLOR, stroke_width=BORDER))
 
     def cell_origin(col: int, row: int) -> tuple[float, float]:
         return (PUZZLE_PAD + BORDER + col * (CELL_PX + GAP),
                 PUZZLE_PAD + BORDER + row * (CELL_PX + GAP))
 
-    # 3×3 퍼즐 — (col, row) = (0..2, 0..2)
+    # 3×3 퍼즐 — (2,2)에는 정답이 그려진다
     for r in range(3):
         for c in range(3):
             ox, oy = cell_origin(c, r)
-            if r == 2 and c == 2:
-                cell_rect = svg_elem('rect',
-                    x=ox, y=oy, width=CELL_PX, height=CELL_PX,
-                    rx=4, fill='#f4f4f4', stroke='#cccccc', stroke_width=0.5)
-                root.append(cell_rect)
-                txt = ET.Element('text')
-                txt.set('x', str(ox + CELL_PX / 2))
-                txt.set('y', str(oy + CELL_PX / 2 + 9))
-                txt.set('text-anchor', 'middle')
-                txt.set('font-size', '28')
-                txt.set('font-family', 'Arial, sans-serif')
-                txt.set('fill', '#999999')
-                txt.text = '?'
-                root.append(txt)
-            else:
-                _draw_cell_content(root, ox, oy, cell_layers[r][c], cell_bg[r][c])
+            _draw_cell_content(root, ox, oy, cell_layers[r][c], cell_bg[r][c])
 
-    # (col, row) = (3, 0..2) 위치는 그리지 않고 투명하게 비워둠
-
-    # 보기 4칸 — (col, row) = (0..3, 3)
-    for idx, (ch_layers, ch_bg) in enumerate(choice_specs):
+    # 마지막 줄 — 오답 3칸
+    for idx, (ch_layers, ch_bg) in enumerate(wrong_specs):
         ox, oy = cell_origin(idx, 3)
         _draw_cell_content(root, ox, oy, ch_layers, ch_bg)
 
     ET.indent(root, space='  ')
-    return ET.tostring(root, encoding='unicode', xml_declaration=False), correct_index
+    return ET.tostring(root, encoding='unicode', xml_declaration=False)
 
 
 # ── 개별 셀 SVG ────────────────────────────────────────────
@@ -1049,13 +1031,13 @@ if __name__ == '__main__':
     #     f.write(pattern_svg)
     # print(f'✓ 배경/채움 패턴 예시 SVG 저장: {pattern_path}')
 
-    # 퍼즐 + 4지선다 보기 — 실행할 때마다 무작위로 (배치 방향 / 도형 종류 / 개수 진행을
+    # 퍼즐 + 오답 보기 — 실행할 때마다 무작위로 (배치 방향 / 도형 종류 / 개수 진행을
     # 새로 뽑아) 다른 퍼즐을 만들되, 9칸을 겹침 없이 3등분하는 분할 규칙과 등차수열
     # 진행 규칙은 항상 보존되므로 매번 풀이 가능한 일관된 퍼즐이 나온다.
-    quiz_svg, correct_index, explanation = generate_random_puzzle_with_choices_svg()
+    quiz_svg, explanation = generate_random_puzzle_with_choices_svg()
     quiz_path = os.path.join(out_dir, 'puzzle_with_choices.svg')
     with open(quiz_path, 'w', encoding='utf-8') as f:
         f.write(quiz_svg)
-    print(f'✓ 퍼즐+보기 SVG 저장: {quiz_path}  (정답: {correct_index + 1}번째 보기)')
-    print('\n[해설] 칸 번호는 1~9, 왼쪽 위부터 가로로 읽는 순서(오른쪽 아래 "?" 칸이 9):')
+    print(f'✓ 퍼즐+오답 SVG 저장: {quiz_path}  (정답은 3행 3열 칸, 마지막 줄은 오답 3개)')
+    print('\n[해설] 칸 번호는 1~9, 왼쪽 위부터 가로로 읽는 순서(오른쪽 아래 정답 칸이 9):')
     print(explanation)

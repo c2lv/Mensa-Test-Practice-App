@@ -1,48 +1,46 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="510" height="510" viewBox="0 0 510 510">
-  <rect x="1.5" y="1.5" width="507" height="507" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3" />
+<svg xmlns="http://www.w3.org/2000/svg" width="386" height="510" viewBox="0 0 386 510">
+  <rect x="1.5" y="1.5" width="383" height="507" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3" />
   <rect x="9" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="25" y1="25" x2="113" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="25" y1="25" x2="25" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="113" y1="25" x2="113" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="113" x2="113" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="133" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="237" y1="25" x2="149" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="149" y1="25" x2="237" y2="25" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="237" y1="25" x2="237" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="149" y1="25" x2="149" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="149" y1="25" x2="237" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="149" y1="113" x2="237" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="257" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="273" y1="25" x2="361" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="273" y1="25" x2="361" y2="25" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="361" y1="25" x2="361" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="25" x2="273" y2="113" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="9" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="25" y1="237" x2="113" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="113" y1="149" x2="25" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="25" y1="149" x2="113" y2="149" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="237" x2="113" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="133" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="149" y1="149" x2="237" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="149" y1="149" x2="237" y2="149" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="149" y1="149" x2="149" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="149" y1="237" x2="237" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="257" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="273" y1="237" x2="361" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="273" y1="149" x2="361" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="149" x2="361" y2="149" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="361" y1="149" x2="361" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="273" y1="149" x2="273" y2="237" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="9" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <line x1="113" y1="273" x2="113" y2="361" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="25" y1="361" x2="113" y2="361" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="133" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <line x1="149" y1="273" x2="237" y2="273" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="149" y1="361" x2="237" y2="361" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="237" y1="273" x2="237" y2="361" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <rect x="257" y="257" width="120" height="120" rx="4" fill="#f4f4f4" stroke="#cccccc" stroke-width="0.5" />
-  <text x="317.0" y="326.0" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#999999">?</text>
+  <rect x="257" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <line x1="273" y1="273" x2="361" y2="273" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="273" x2="273" y2="361" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="273" x2="361" y2="361" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="9" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="113" y1="397" x2="25" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="25" y1="397" x2="113" y2="397" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="25" y1="485" x2="113" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="133" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <line x1="149" y1="397" x2="149" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="149" y1="397" x2="237" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="149" y1="485" x2="237" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="237" y1="397" x2="237" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <rect x="257" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="273" y1="397" x2="361" y2="397" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="361" y1="397" x2="361" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="397" x2="361" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
   <line x1="273" y1="485" x2="361" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="361" y1="397" x2="273" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <rect x="381" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
-  <line x1="485" y1="397" x2="397" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="397" y1="397" x2="485" y2="397" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
-  <line x1="485" y1="397" x2="485" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="397" x2="361" y2="397" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
+  <line x1="273" y1="397" x2="273" y2="485" stroke="#1a1a1a" stroke-width="2.5" stroke-linecap="round" />
 </svg>

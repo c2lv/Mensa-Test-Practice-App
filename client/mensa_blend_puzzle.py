@@ -105,20 +105,6 @@ def _draw_cell(parent: ET.Element, ox: float, oy: float, shapes: list[ShapeKind]
         _draw_shape_icon(parent, cx, cy, r, kind)
 
 
-def _draw_answer_placeholder(parent: ET.Element, ox: float, oy: float) -> None:
-    parent.append(svg_elem('rect', x=ox, y=oy, width=CELL_PX, height=CELL_PX,
-                           rx=4, fill='#f4f4f4', stroke='#cccccc', stroke_width=0.5))
-    txt = ET.Element('text')
-    txt.set('x', str(ox + CELL_PX / 2))
-    txt.set('y', str(oy + CELL_PX / 2 + 9))
-    txt.set('text-anchor', 'middle')
-    txt.set('font-size', '28')
-    txt.set('font-family', 'Arial, sans-serif')
-    txt.set('fill', '#999999')
-    txt.text = '?'
-    parent.append(txt)
-
-
 # ── 퍼즐 배치 생성 ─────────────────────────────────────────
 
 RANDOM_PLACEMENTS: list[PlacementType] = ['x', 'y', 'ld', 'rd']
@@ -241,30 +227,31 @@ def explain_blend_puzzle(groups: list[BlendGroup]) -> str:
 
 # ── SVG 조립 (3×3 퍼즐 + 4지선다 보기) ───────────────────────
 
-def generate_blend_puzzle_with_choices_svg(seed: int | None = None) -> tuple[str, int, str]:
+def generate_blend_puzzle_with_choices_svg(seed: int | None = None) -> tuple[str, str]:
     """
     호출할 때마다 배치(행/열/대각선)와 도형 쌍은 무작위이지만 "양 끝 단일 도형 +
-    가운데 겹침"이라는 규칙은 항상 보존되는 3×3 퍼즐과 4지선다 보기를 하나의
-    정사각형 SVG로 생성한다.
+    가운데 겹침"이라는 규칙은 항상 보존되는 3×3 퍼즐과 오답 3개를 하나의 SVG
+    (가로 3칸 × 세로 4칸)로 생성한다. 정답은 3행 3열 칸에 그대로 그려진다.
 
-    Returns: (svg_string, correct_index, explanation)
+    Returns: (svg_string, explanation)
     """
     rng = random.Random(seed)
     cell_shapes, groups = generate_blend_layout(rng)
     correct = cell_shapes[2][2]
     choices, correct_index = generate_blend_choice_set(correct, rng)
+    wrong = [c for i, c in enumerate(choices) if i != correct_index]
 
-    grid_n = 4  # 3×3 퍼즐 + 보기 4칸을 정사각형 캔버스 하나에 담기 위한 기준 격자
-    total = PUZZLE_PAD * 2 + CELL_PX * grid_n + GAP * (grid_n - 1) + BORDER * 2
+    total_w = PUZZLE_PAD * 2 + CELL_PX * 3 + GAP * 2 + BORDER * 2
+    total_h = PUZZLE_PAD * 2 + CELL_PX * 4 + GAP * 3 + BORDER * 2
     root = ET.Element('svg', {
         'xmlns': 'http://www.w3.org/2000/svg',
-        'width': str(total),
-        'height': str(total),
-        'viewBox': f'0 0 {total} {total}',
+        'width': str(total_w),
+        'height': str(total_h),
+        'viewBox': f'0 0 {total_w} {total_h}',
     })
     root.append(svg_elem('rect',
         x=BORDER / 2, y=BORDER / 2,
-        width=total - BORDER, height=total - BORDER,
+        width=total_w - BORDER, height=total_h - BORDER,
         rx=8, fill='none', stroke=COLOR, stroke_width=BORDER))
 
     def cell_origin(col: int, row: int) -> tuple[float, float]:
@@ -274,18 +261,15 @@ def generate_blend_puzzle_with_choices_svg(seed: int | None = None) -> tuple[str
     for r in range(3):
         for c in range(3):
             ox, oy = cell_origin(c, r)
-            if r == 2 and c == 2:
-                _draw_answer_placeholder(root, ox, oy)
-            else:
-                _draw_cell(root, ox, oy, cell_shapes[r][c])
+            _draw_cell(root, ox, oy, cell_shapes[r][c])  # (2,2)에는 정답이 그려진다
 
-    for idx, shapes in enumerate(choices):
+    for idx, shapes in enumerate(wrong):
         ox, oy = cell_origin(idx, 3)
         _draw_cell(root, ox, oy, shapes)
 
     ET.indent(root, space='  ')
     svg = ET.tostring(root, encoding='unicode', xml_declaration=False)
-    return svg, correct_index, explain_blend_puzzle(groups)
+    return svg, explain_blend_puzzle(groups)
 
 
 # ── 메인 ───────────────────────────────────────────────────
@@ -296,10 +280,10 @@ if __name__ == '__main__':
     out_dir = 'output'
     os.makedirs(out_dir, exist_ok=True)
 
-    quiz_svg, correct_index, explanation = generate_blend_puzzle_with_choices_svg()
+    quiz_svg, explanation = generate_blend_puzzle_with_choices_svg()
     quiz_path = os.path.join(out_dir, 'blend_puzzle_with_choices.svg')
     with open(quiz_path, 'w', encoding='utf-8') as f:
         f.write(quiz_svg)
-    print(f'✓ 결합형 퍼즐+보기 SVG 저장: {quiz_path}  (정답: {correct_index + 1}번째 보기)')
-    print('\n[해설] 칸 번호는 1~9, 왼쪽 위부터 가로로 읽는 순서(오른쪽 아래 "?" 칸이 9):')
+    print(f'✓ 결합형 퍼즐+오답 SVG 저장: {quiz_path}  (정답은 3행 3열 칸, 마지막 줄은 오답 3개)')
+    print('\n[해설] 칸 번호는 1~9, 왼쪽 위부터 가로로 읽는 순서(오른쪽 아래 정답 칸이 9):')
     print(explanation)

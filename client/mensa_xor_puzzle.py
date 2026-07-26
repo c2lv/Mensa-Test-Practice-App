@@ -199,20 +199,6 @@ def _draw_cell(parent: ET.Element, ox: float, oy: float, elements: frozenset, st
     style.render(parent, ox, oy, elements)
 
 
-def _draw_answer_placeholder(parent: ET.Element, ox: float, oy: float) -> None:
-    parent.append(svg_elem('rect', x=ox, y=oy, width=CELL_PX, height=CELL_PX,
-                           rx=4, fill='#f4f4f4', stroke='#cccccc', stroke_width=0.5))
-    txt = ET.Element('text')
-    txt.set('x', str(ox + CELL_PX / 2))
-    txt.set('y', str(oy + CELL_PX / 2 + 9))
-    txt.set('text-anchor', 'middle')
-    txt.set('font-size', '28')
-    txt.set('font-family', 'Arial, sans-serif')
-    txt.set('fill', '#999999')
-    txt.text = '?'
-    parent.append(txt)
-
-
 # ── 퍼즐 배치 생성 ─────────────────────────────────────────
 
 RANDOM_PLACEMENTS: list[PlacementType] = ['x', 'y', 'ld', 'rd']  # 행/열/대각선 중 하나로 XOR 관계를 둔다
@@ -318,13 +304,13 @@ def explain_xor_puzzle(groups: list[tuple[PlacementType, int, frozenset, frozens
 
 # ── SVG 조립 (3×3 퍼즐 + 4지선다 보기) ───────────────────────
 
-def generate_xor_puzzle_with_choices_svg(style_key: str, seed: int | None = None) -> tuple[str, int, str]:
+def generate_xor_puzzle_with_choices_svg(style_key: str, seed: int | None = None) -> tuple[str, str]:
     """
     지정한 스타일('line'/'ray'/'subdivision'/'bitmap')로, 행/열/대각선 중 하나를 골라
-    그 줄의 첫 두 칸을 XOR한 결과가 세 번째 칸에 나타나는 3×3 퍼즐과 4지선다 보기를
-    하나의 정사각형 SVG로 생성한다.
+    그 줄의 첫 두 칸을 XOR한 결과가 세 번째 칸에 나타나는 3×3 퍼즐과 오답 3개를
+    하나의 SVG(가로 3칸 × 세로 4칸)로 생성한다. 정답은 3행 3열 칸에 그대로 그려진다.
 
-    Returns: (svg_string, correct_index, explanation)
+    Returns: (svg_string, explanation)
     """
     style = STYLES[style_key]
     rng = random.Random(seed)
@@ -336,18 +322,19 @@ def generate_xor_puzzle_with_choices_svg(style_key: str, seed: int | None = None
     owning_pidx = next(pidx for pidx in range(3) if get_placed_cells(placement, pidx)[2] == (2, 2))
     _, _, a, b, _ = groups[owning_pidx]
     choices, correct_index = generate_xor_choice_set(a, b, style, rng)
+    wrong = [c for i, c in enumerate(choices) if i != correct_index]
 
-    grid_n = 4
-    total = PUZZLE_PAD * 2 + CELL_PX * grid_n + GAP * (grid_n - 1) + BORDER * 2
+    total_w = PUZZLE_PAD * 2 + CELL_PX * 3 + GAP * 2 + BORDER * 2
+    total_h = PUZZLE_PAD * 2 + CELL_PX * 4 + GAP * 3 + BORDER * 2
     root = ET.Element('svg', {
         'xmlns': 'http://www.w3.org/2000/svg',
-        'width': str(total),
-        'height': str(total),
-        'viewBox': f'0 0 {total} {total}',
+        'width': str(total_w),
+        'height': str(total_h),
+        'viewBox': f'0 0 {total_w} {total_h}',
     })
     root.append(svg_elem('rect',
         x=BORDER / 2, y=BORDER / 2,
-        width=total - BORDER, height=total - BORDER,
+        width=total_w - BORDER, height=total_h - BORDER,
         rx=8, fill='none', stroke=COLOR, stroke_width=BORDER))
 
     def cell_origin(col: int, row: int) -> tuple[float, float]:
@@ -357,27 +344,24 @@ def generate_xor_puzzle_with_choices_svg(style_key: str, seed: int | None = None
     for r in range(3):
         for c in range(3):
             ox, oy = cell_origin(c, r)
-            if r == 2 and c == 2:
-                _draw_answer_placeholder(root, ox, oy)
-            else:
-                _draw_cell(root, ox, oy, cell_sets[r][c], style)
+            _draw_cell(root, ox, oy, cell_sets[r][c], style)  # (2,2)에는 정답이 그려진다
 
-    for idx, elements in enumerate(choices):
+    for idx, elements in enumerate(wrong):
         ox, oy = cell_origin(idx, 3)
         _draw_cell(root, ox, oy, elements, style)
 
     ET.indent(root, space='  ')
     svg = ET.tostring(root, encoding='unicode', xml_declaration=False)
-    return svg, correct_index, explain_xor_puzzle(groups, style)
+    return svg, explain_xor_puzzle(groups, style)
 
 
-def generate_random_xor_puzzle_with_choices_svg(seed: int | None = None) -> tuple[str, int, str, str]:
-    """스타일 4종 중 하나를 무작위로 골라 퍼즐을 생성한다. Returns: (svg, correct_index, explanation, style_key)"""
+def generate_random_xor_puzzle_with_choices_svg(seed: int | None = None) -> tuple[str, str, str]:
+    """스타일 5종 중 하나를 무작위로 골라 퍼즐을 생성한다. Returns: (svg, explanation, style_key)"""
     rng = random.Random(seed)
     style_key = rng.choice(list(STYLES))
     sub_seed = rng.randint(0, 2 ** 31 - 1)
-    svg, correct_index, explanation = generate_xor_puzzle_with_choices_svg(style_key, seed=sub_seed)
-    return svg, correct_index, explanation, style_key
+    svg, explanation = generate_xor_puzzle_with_choices_svg(style_key, seed=sub_seed)
+    return svg, explanation, style_key
 
 
 # ── 메인 ───────────────────────────────────────────────────
@@ -389,10 +373,10 @@ if __name__ == '__main__':
     os.makedirs(out_dir, exist_ok=True)
 
     for key in STYLES:
-        svg, correct_index, explanation = generate_xor_puzzle_with_choices_svg(key, seed=None)
+        svg, explanation = generate_xor_puzzle_with_choices_svg(key, seed=None)
         path = os.path.join(out_dir, f'xor_puzzle_{key}.svg')
         with open(path, 'w', encoding='utf-8') as f:
             f.write(svg)
-        print(f'✓ [{key}] 저장: {path}  (정답: {correct_index + 1}번째 보기)')
+        print(f'✓ [{key}] 저장: {path}  (정답은 3행 3열 칸, 마지막 줄은 오답 3개)')
         print(explanation)
         print()
