@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="510" height="510" viewBox="0 0 510 510">
+  <rect x="1.5" y="1.5" width="507" height="507" rx="8" fill="none" stroke="#1a1a1a" stroke-width="3" />
+  <rect x="9" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <rect x="30.6" y="30.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="133" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <rect x="154.6" y="30.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 193.0 69.0)" />
+  <rect x="257" y="9" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <polygon points="317.0,30.6 350.25,88.20 283.75,88.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(180 317.0 69.0)" />
+  <rect x="9" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <rect x="30.6" y="154.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="30.6" y="154.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 69.0 193.0)" />
+  <rect x="133" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <rect x="154.6" y="154.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 193.0 193.0)" />
+  <circle cx="193.0" cy="193.0" r="38.4" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="257" y="133" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <polygon points="317.0,154.6 350.25,212.20 283.75,212.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(180 317.0 193.0)" />
+  <polygon points="317.0,154.6 350.25,212.20 283.75,212.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="9" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <rect x="30.6" y="278.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 69.0 317.0)" />
+  <rect x="133" y="257" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <circle cx="193.0" cy="317.0" r="38.4" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="257" y="257" width="120" height="120" rx="4" fill="#f4f4f4" stroke="#cccccc" stroke-width="0.5" />
+  <text x="317.0" y="326.0" text-anchor="middle" font-size="28" font-family="Arial, sans-serif" fill="#999999">?</text>
+  <rect x="9" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <rect x="30.6" y="402.6" width="76.8" height="76.8" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(45 69.0 441.0)" />
+  <rect x="133" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <polygon points="193.0,402.6 226.25,460.20 159.75,460.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="257" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <polygon points="317.0,402.6 350.25,460.20 283.75,460.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <circle cx="317.0" cy="441.0" r="38.4" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <rect x="381" y="381" width="120" height="120" rx="4" fill="#ffffff" stroke="#cccccc" stroke-width="0.5" />
+  <polygon points="441.0,402.6 474.25,460.20 407.75,460.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" />
+  <polygon points="441.0,402.6 474.25,460.20 407.75,460.20" fill="none" stroke="#1a1a1a" stroke-width="2.5" transform="rotate(180 441.0 441.0)" />
+</svg>
